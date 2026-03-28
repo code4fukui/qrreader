@@ -1,7 +1,6 @@
 Here is the translation of the English markdown chunk to Japanese:
 
 # QRリーダー
-The English README is here: [README.md](README.md)
 
 シンプルなQRコードリーダーWebアプリケーションです。
 
